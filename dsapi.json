@@ -1,0 +1,49 @@
+{
+  "classes": [
+    {
+      "class": "10",
+      "subjects": [
+        {
+          "name": "Science",
+          "chapters": [
+            {
+              "name": "Current Electricity",
+              "lectures": [
+                {
+                  "number": 1,
+                  "title": "Electric Current and Potential Difference",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=mc979OhitAg"
+                },
+                {
+                  "number": 2,
+                  "title": "Ohm's Law and Circuit Diagrams",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=HsLLq6Rm5tU"
+                },
+                {
+                  "number": 3,
+                  "title": "Resistors in Series and Parallel",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=O8M2z2hI1kY"
+                }
+              ]
+            },
+            {
+              "name": "Light — Reflection and Refraction",
+              "lectures": [
+                {
+                  "number": 1,
+                  "title": "Spherical Mirrors and Ray Diagrams",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=R90z8X2Q3wM"
+                },
+                {
+                  "number": "One Shot",
+                  "title": "Refraction and Lens Formula Revision",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
